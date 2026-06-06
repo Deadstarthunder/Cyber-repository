@@ -1,0 +1,30 @@
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+Install the latest PowerShell for new features and improvements! https://aka.ms/PSWindows
+
+PS C:\Users\exert> python3
+Python 3.14.5 (tags/v3.14.5:5607950, May 10 2026, 10:43:50) [MSC v.1944 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license" for more information.
+>>> myname = "ronnie"
+>>> myname = ronnie
+Traceback (most recent call last):
+  File "<python-input-1>", line 1, in <module>
+    myname = ronnie
+             ^^^^^^
+NameError: name 'ronnie' is not defined
+>>> 4=9
+  File "<python-input-2>", line 1
+    4=9
+    ^
+SyntaxError: cannot assign to literal here. Maybe you meant '==' instead of '='?
+>>> 7+9
+16
+>>> 7 == 9
+False
+>>> 9 ==9
+True
+>>> 9+9
+18
+>>> print("completed by, Ronnie Martin")
+completed by, Ronnie Martin
+>>>
